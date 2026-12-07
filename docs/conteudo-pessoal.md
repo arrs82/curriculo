@@ -92,7 +92,7 @@
     <strong>MEU SERVIDOR PARTICULAR COM UM ACERVO DE 37 TB DE CONTEÚDO</strong>
     </p>
     
-    * Mais de 3.000 filmes
+    * Mais de 3.400 filmes
     * Mais de 100 séries
     * Mais de 150 desenhos e animes
     * Mais de 30 novelas e minisséries

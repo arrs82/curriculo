@@ -32,6 +32,8 @@
     * Responsabilidade e ética profissional;
     * Equilíbrio emocional;
     * Resiliência;
+
+        [:material-hand-pointing-right: Acesso online ao sistema TECNOFIT](https://app.tecnofit.com.br/ng/login?goto=%2Fdashboard%2Fv2){:target="_blank"}
             
     <center>
     ![Alessandro-Phoenix](assets/images/ale-phoenix.png){width="50%"}
